@@ -39,8 +39,8 @@
 ### 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SifisoSiyabonga&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SifisoSiyabonga&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SifisoSiyabonga&theme=tokyonight" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SifisoSiyabonga&theme=tokyonight" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=SifisoSiyabonga&theme=tokyonight&hide_border=true" />
 </div>
