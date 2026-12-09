@@ -23,7 +23,7 @@
 ```ts
 const sifiso = {
   role:       "Computer Systems Engineering Student",
-  basedIn:    "Pretoria, South Africa 🇿🇦",
+  basedIn:    "Pretoria, South Africa",
   building:   ["Full-stack web apps", "IoT & embedded systems"],
   learning:   ["Next.js", "Firebase", "Microcontrollers"],
   lookingFor: "Work-Integrated Learning (WIL) placement",
