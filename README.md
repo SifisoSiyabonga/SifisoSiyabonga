@@ -20,16 +20,14 @@
 <!-- ================= ABOUT ================= -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" /> About me
 
-```ts
-const sifiso = {
-  role:       "Computer Systems Engineering Student",
-  basedIn:    "Pretoria, South Africa",
-  building:   ["Full-stack web apps", "IoT & embedded systems"],
-  learning:   ["Next.js", "Firebase", "Microcontrollers"],
-  lookingFor: "Work-Integrated Learning (WIL) placement",
-  funFact:    "I'd rather automate it than do it twice ⚡",
-};
-```
+Hi there! I'm **Sifiso**, a Computer Systems Engineering student from **Pretoria, South Africa** who loves building things that solve real problems, from websites to smart devices.
+
+- 🎓 Studying **Computer Systems Engineering**
+- 🌐 Building **full-stack web apps** with React, Node.js and Firebase
+- 🔌 Exploring **IoT and embedded systems** with Arduino
+- 🌱 Currently learning **Next.js** and **microcontrollers**
+- 💼 Looking for a **Work-Integrated Learning (WIL)** placement
+- ⚡ Fun fact: I'd rather automate something than do it twice
 
 <!-- ================= STACK ================= -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" /> Tech stack
