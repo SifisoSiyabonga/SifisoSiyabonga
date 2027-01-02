@@ -1,5 +1,5 @@
 <!-- ================= HEADER ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:36bcf7&height=220&section=header&text=Sifiso%20Siyabonga&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Computer%20Systems%20Engineering%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Embedded&descSize=18&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:36bcf7&height=220&section=header&text=Sifiso%20Siyabonga&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Junior%20Full-Stack%20Developer%20%E2%80%A2%20Web%20Apps%20%E2%80%A2%20Embedded&descSize=18&descAlignY=58&animation=fadeIn" />
 
 <div align="center">
 
@@ -20,9 +20,8 @@
 <!-- ================= ABOUT ================= -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" /> About me
 
-Hi there! I'm **Sifiso**, a Computer Systems Engineering student from **Pretoria, South Africa** who loves building things that solve real problems, from websites to smart devices.
+Hi there! I'm **Sifiso**, a junior full-stack developer from **Pretoria, South Africa** who loves building things that solve real problems, from websites to smart devices.
 
-- 🎓 Studying **Computer Systems Engineering**
 - 🌐 Building **full-stack web apps** with React, Angular, Node.js and Firebase
 - 🔌 Exploring **IoT and embedded systems** with Arduino
 - 🌱 Currently learning **Next.js** and **microcontrollers**
