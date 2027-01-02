@@ -3,14 +3,14 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=I+build+full-stack+web+apps+%F0%9F%8C%90;I+wire+up+microcontrollers+%26+IoT+%F0%9F%94%8C;I+turn+real+problems+into+useful+tools+%E2%9A%A1;Open+to+WIL+opportunities+%F0%9F%92%BC" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=I+build+full-stack+web+apps+%F0%9F%8C%90;I+wire+up+microcontrollers+%26+IoT+%F0%9F%94%8C;I+turn+real+problems+into+useful+tools+%E2%9A%A1;Open+to+junior+developer+roles+%F0%9F%92%BC" alt="Typing intro" />
 
 <br/>
 
 <a href="https://sifisosiyabonga.github.io/SifisoTheEngineerPortfolio.io/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://sifiso-pied.vercel.app"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Pretoria,_South_Africa-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=36BCF7" />
-<img src="https://img.shields.io/badge/Open_to-WIL-2ea043?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open_to-Junior_Developer_roles-2ea043?style=for-the-badge" />
 <!-- LinkedIn: replace YOUR-HANDLE and remove the comment arrows
 <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 -->
@@ -23,10 +23,11 @@
 Hi there! I'm **Sifiso**, a Computer Systems Engineering student from **Pretoria, South Africa** who loves building things that solve real problems, from websites to smart devices.
 
 - 🎓 Studying **Computer Systems Engineering**
-- 🌐 Building **full-stack web apps** with React, Node.js and Firebase
+- 🌐 Building **full-stack web apps** with React, Angular, Node.js and Firebase
 - 🔌 Exploring **IoT and embedded systems** with Arduino
 - 🌱 Currently learning **Next.js** and **microcontrollers**
-- 💼 Looking for a **Work-Integrated Learning (WIL)** placement
+- 💻 **6 months of experience** in software development
+- 💼 Looking for a **junior developer** position
 - ⚡ Fun fact: I'd rather automate something than do it twice
 
 <!-- ================= STACK ================= -->
@@ -39,7 +40,7 @@ Hi there! I'm **Sifiso**, a Computer Systems Engineering student from **Pretoria
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,angular,nextjs,vite,tailwind&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>Backend &amp; Data</b></td>
@@ -61,12 +62,12 @@ Hi there! I'm **Sifiso**, a Computer Systems Engineering student from **Pretoria
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📄 <a href="https://github.com/SifisoSiyabonga/unisa-r4c-app">UNISA → R4C Converter</a></h3>
-      <p>Turns the R4P export and UNISA reply into the R4C upload file, one row per candidate.</p>
-      <img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB" />
+      <h3>🛍️ <a href="https://github.com/SifisoSiyabonga/mzansi-threads">Mzansi Threads</a></h3>
+      <p>Online clothing shop: search, cart, checkout, accounts, order emails and an admin page.</p>
+      <img src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
-      <br/><br/><a href="https://unisa-r4c-converter.web.app"><b>🔗 Live demo</b></a>
+      <br/><br/><a href="https://mzansi-thread.web.app"><b>🔗 Live demo</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🏠 <a href="https://github.com/SifisoSiyabonga/SmartHouse-Automation-System">SmartHouse Automation</a></h3>
@@ -80,9 +81,9 @@ Hi there! I'm **Sifiso**, a Computer Systems Engineering student from **Pretoria
     <td width="50%" valign="top">
       <h3>🏢 <a href="https://github.com/SifisoSiyabonga/Sibanyoni-Property-Management-Systems">Property Management System</a></h3>
       <p>Apartment rentals: browse, book, tenant dashboards, maintenance tickets and admin overview.</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
+      <br/><br/><a href="https://sibanyoni-rentals.web.app"><b>🔗 Live demo</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🚗 <a href="https://github.com/SifisoSiyabonga/car-Dealership">Car Dealership</a></h3>
@@ -99,13 +100,15 @@ Hi there! I'm **Sifiso**, a Computer Systems Engineering student from **Pretoria
       <img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/Firestore-FFCA28?logo=firebase&logoColor=black" />
+      <br/><br/><a href="https://my-task-16dcf.web.app"><b>🔗 Live demo</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/SifisoSiyabonga/my-uptime-monitor">Uptime Monitor</a></h3>
-      <p>Keeps an eye on websites and reports when they go down.</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" />
+      <h3>🤖 <a href="https://github.com/SifisoSiyabonga/AI-Study-and-Student-Assistant-Strategy">AI Study Assistant</a></h3>
+      <p>Chat with an AI tutor about your own notes. Saved chats, accounts and an installable app.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
+      <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?logo=googlegemini&logoColor=white" />
+      <br/><br/><a href="https://ai-study-assistant-za.web.app"><b>🔗 Live demo</b></a>
     </td>
   </tr>
 </table>
