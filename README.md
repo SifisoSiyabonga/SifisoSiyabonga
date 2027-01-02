@@ -112,6 +112,14 @@ Hi there! I'm **Sifiso**, a junior full-stack developer from **Pretoria, South A
       <br/><br/><a href="https://ai-study-assistant-za.web.app"><b>🔗 Live demo</b></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🚗 <a href="https://github.com/SifisoSiyabonga/car-Dealership">Car Dealership</a></h3>
+      <p>Browse cars, view specs, user accounts and an admin inventory dashboard.</p>
+      <img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
+    </td>
+  </tr>
 </table>
 
 <!-- ================= STATS ================= -->
