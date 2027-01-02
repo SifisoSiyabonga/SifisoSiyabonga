@@ -24,7 +24,7 @@ Hi there! I'm **Sifiso**, a junior full-stack developer from **Pretoria, South A
 
 - 🌐 Building **full-stack web apps** with React, Angular, Node.js and Firebase
 - 🔌 Exploring **IoT and embedded systems** with Arduino
-- 🌱 Currently learning **Next.js** and **microcontrollers**
+- 📚 Studied **Next.js** and **microcontrollers**
 - 💻 **6 months of experience** in software development
 - 💼 Looking for a **junior developer** position
 - ⚡ Fun fact: I'd rather automate something than do it twice
@@ -74,6 +74,7 @@ Hi there! I'm **Sifiso**, a junior full-stack developer from **Pretoria, South A
       <img src="https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+      <br/><br/><a href="https://smarthome-55c42.web.app"><b>🔗 Live demo</b></a>
     </td>
   </tr>
   <tr>
@@ -85,11 +86,12 @@ Hi there! I'm **Sifiso**, a junior full-stack developer from **Pretoria, South A
       <br/><br/><a href="https://sibanyoni-rentals.web.app"><b>🔗 Live demo</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🚗 <a href="https://github.com/SifisoSiyabonga/car-Dealership">Car Dealership</a></h3>
-      <p>Browse cars, view specs, user accounts and an admin inventory dashboard.</p>
-      <img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" />
+      <h3>⛅ <a href="https://github.com/SifisoSiyabonga/Weather-Application">Weather App</a></h3>
+      <p>Live weather for any city, and it installs on your phone like an app.</p>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+      <br/><br/><a href="https://sifisosiyabonga.github.io/Weather-Application/"><b>🔗 Live demo</b></a>
     </td>
   </tr>
   <tr>
