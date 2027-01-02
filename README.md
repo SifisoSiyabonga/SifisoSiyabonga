@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://sifisosiyabonga.github.io/SifisoTheEngineerPortfolio.io/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://developwithsfiso.web.app"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Pretoria,_South_Africa-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=36BCF7" />
 <img src="https://img.shields.io/badge/Open_to-Junior_Developer_roles-2ea043?style=for-the-badge" />
 <!-- LinkedIn: replace YOUR-HANDLE and remove the comment arrows
